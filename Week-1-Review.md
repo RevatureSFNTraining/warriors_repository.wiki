@@ -2,6 +2,15 @@ SDLC
 
 What are the 8 Steps in SDLC?
 
+1) Gather requirements
+2) Analysis
+3) Design
+4) Development
+5) Testing
+6) User acceptance testing
+7) Release
+8) Maintenance 
+
 What Methodologies do we have for SDLC?
 
 What Frameworks do we have for Agile, besides eXtreme Programming?
