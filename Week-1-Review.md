@@ -40,9 +40,9 @@ Story points are an estimate of difficulty for a given task that are used to cal
 Salesforce is the world’s #1 customer relationship management (CRM) platform that helps marketing, sales, commerce, service and IT teams to collaborate from anywhere.
 
 ### Describe the architecture Salesforce has.
-* Salesforce features software as a service (SaaS), a software distribution model where a cloud provider hosts applications and makes them available to users over the internet.
+* Software as a service (SaaS), a software distribution model where a cloud provider hosts applications and makes them available to users over the internet.
 
-*Platform as a service (PaaS) where architectures keep their underlying infrastructure hidden from developers and users.
+* Platform as a service (PaaS) where architectures keep their underlying infrastructure hidden from developers and users.
 
 ### What is an ERD?
 
