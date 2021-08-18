@@ -1,6 +1,6 @@
-SDLC
+## SDLC
 
-What are the 8 Steps in SDLC?
+### What are the 8 Steps in SDLC?
 
 1) Gather requirements
 2) Analysis
@@ -11,15 +11,15 @@ What are the 8 Steps in SDLC?
 7) Release
 8) Maintenance 
 
-What Methodologies do we have for SDLC?
+### What Methodologies do we have for SDLC?
 
 Big Bang Methodology, Waterfall Methodology, and Agile Methodology.
 
-What Frameworks do we have for Agile, besides eXtreme Programming?
+### What Frameworks do we have for Agile, besides eXtreme Programming?
 
 Scrum, kanban, and scrumban.
 
-What are some pros and cons for the above Frameworks?
+### What are some pros and cons for the above Frameworks?
 
 Pros:
 
@@ -29,37 +29,46 @@ Pros:
 
 Cons:
 
-What are story points and what are they used for?
+### What are story points and what are they used for?
 
-SF Architecture & Data Modeling
+Story points are an estimate of difficulty for a given task that are used to calculate velocity during a sprint.
 
-What is Salesforce?
+## SF Architecture & Data Modeling
 
-Describe the architecture Salesforce has.
+### What is Salesforce?
 
-What is an ERD?
+Salesforce is the world’s #1 customer relationship management (CRM) platform that helps marketing, sales, commerce, service and IT teams to collaborate from anywhere.
 
-Name 4 standard objects and their typical use
+### Describe the architecture Salesforce has.
 
-Where is the case-sensitive, 15 digit ID found? What is the difference between the 15 digit and 18 digit ID
 
-Name 9 field data types.
+### What is an ERD?
 
-What can a picklist field be dependent on?
+An Entity Relationship Diagram (ERD) is a type of flowchart that illustrates how entities relate to each other within a system.
 
-What is the Schema Builder and what are some of the limitations it?
+### Name 4 standard objects and their typical use
 
-Relationships and Intro to Security
+### Where is the case-sensitive, 15 digit ID found? 
 
-What kinds of relationships can be modeled in Salesforce?
+### What is the difference between the 15 digit and 18 digit ID
 
-What kinds of relationships exist in Salesforce using Relationship Fields?
-What relationship is tightly coupled, and what are some limitations to it?
+### Name 9 field data types.
 
-What relationship is loosely coupled and what are some limitations to it?
+### What can a picklist field be dependent on?
 
-How is org level security controlled?
+### What is the Schema Builder and what are some of the limitations it?
 
-What levels of access can be set for object level security?
+## Relationships and Intro to Security
 
-What is a permission set and when would you use it?
+### What kinds of relationships can be modeled in Salesforce?
+
+### What kinds of relationships exist in Salesforce using Relationship Fields?
+### What relationship is tightly coupled, and what are some limitations to it?
+
+### What relationship is loosely coupled and what are some limitations to it?
+
+### How is org level security controlled?
+
+### What levels of access can be set for object level security?
+
+### What is a permission set and when would you use it?
