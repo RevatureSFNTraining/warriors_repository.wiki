@@ -13,7 +13,11 @@ What are the 8 Steps in SDLC?
 
 What Methodologies do we have for SDLC?
 
+Big Bang Methodology, Waterfall Methodology, and Agile Methodology.
+
 What Frameworks do we have for Agile, besides eXtreme Programming?
+
+Scrum, kanban, and scrumban.
 
 What are some pros and cons for the above Frameworks?
 
