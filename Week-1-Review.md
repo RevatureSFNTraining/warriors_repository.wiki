@@ -21,13 +21,27 @@ Scrum, kanban, and scrumban.
 
 ### What are some pros and cons for the above Frameworks?
 
+Scrum: 
 Pros:
+1. It is easier to find and fix mistakes.
+2. You can adapt to changing client needs and input with short sprints.
+3. Clients are involved in the process more often, leading to more desired results.
 
 Cons:
+1. Firm final deadlines are lacking, which can result into feature creep.
+2. Strong commitments from each team member are required in order to succeed with Scrum.
+3. Cost valuations and firm time limits are lacking, which can cause uncertainty.
 
+Kanban:
 Pros:
+1. It is event driven instead of timeboxed.
+2. It is persistent.
+3. It allows for specialists, such as testers.
 
 Cons:
+1. Can get overcomplicated really easily.
+2. Development issues if the board is not frequently updated.
+3. Lacks a timing element, which can cause issues with project timelines.
 
 ### What are story points and what are they used for?
 
