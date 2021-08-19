@@ -55,7 +55,9 @@ An Entity Relationship Diagram (ERD) is a type of flowchart that illustrates how
 4)
 
 
-### Where is the case-sensitive, 15 digit ID found? 
+### Where is the case-sensitive, 15 digit ID found?
+
+It's found within the default ID field for every object recorded and is used internally, commonly used in reports and formulas.
 
 ### What is the difference between the 15 digit and 18 digit ID
 
