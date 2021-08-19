@@ -56,6 +56,8 @@ Salesforce is the world’s #1 customer relationship management (CRM) platform t
 ### Describe the architecture Salesforce has.
 * Software as a service (SaaS), a software distribution model where a cloud provider hosts applications and makes them available to users over the internet.
 
+* Platform as a service (PaaS) is a category of cloud computing services that allows customers to utilize an existing computing platform and one or more applications without the complexity of building and maintaining the infrastructure typically associated with developing and launching an application.
+
 * Platform as a service (PaaS) where architectures keep their underlying infrastructure hidden from developers and users.
 
 ### What is an ERD?
