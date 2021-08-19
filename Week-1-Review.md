@@ -84,9 +84,9 @@ The Schema Builder is a robust data visualization tool within Salesforce in whic
 
 ### What kinds of relationships exist in Salesforce using Relationship Fields?
 
--Lookup
--Master-Detail
--External Lookup
+- Lookup
+- Master-Detail
+- External Lookup
 
 ### What relationship is tightly coupled, and what are some limitations to it?
 
