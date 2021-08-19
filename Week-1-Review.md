@@ -49,7 +49,7 @@ Salesforce is the world’s #1 customer relationship management (CRM) platform t
 An Entity Relationship Diagram (ERD) is a type of flowchart that illustrates how entities relate to each other within a system.
 
 ### Name 4 standard objects and their typical use
-1) Standard object which comes included with our organization and contains standard fields.
+1)
 2)
 3)
 4)
