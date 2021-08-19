@@ -58,8 +58,6 @@ Salesforce is the world’s #1 customer relationship management (CRM) platform t
 
 * Platform as a service (PaaS) is a category of cloud computing services that allows customers to utilize an existing computing platform and one or more applications without the complexity of building and maintaining the infrastructure typically associated with developing and launching an application.
 
-* Platform as a service (PaaS) where architectures keep their underlying infrastructure hidden from developers and users.
-
 ### What is an ERD?
 
 An Entity Relationship Diagram (ERD) is a type of flowchart that illustrates how entities relate to each other within a system.
