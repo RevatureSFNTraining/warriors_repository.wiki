@@ -49,10 +49,10 @@ Salesforce is the world’s #1 customer relationship management (CRM) platform t
 An Entity Relationship Diagram (ERD) is a type of flowchart that illustrates how entities relate to each other within a system.
 
 ### Name 4 standard objects and their typical use
-1)
-2)
-3)
-4)
+1) Account - Represents an individual account, like an organization or person involved with your business(customers, competitors, partners, etc.)
+2) Contact - Represents an individual person associated with an account.
+3) Lead - Used for individuals who have expressed interest in your business, but have no qualified history and are unassociated with any account.
+4) Opportunity - Typically represent a potential transaction between your company and an account.
 
 
 ### Where is the case-sensitive, 15 digit ID found?
@@ -61,20 +61,40 @@ It's found within the default ID field for every object recorded and is used int
 
 ### What is the difference between the 15 digit and 18 digit ID
 
+The 15-digit ID is case-sensitive and is used internally with Salesforce. The 18-digit ID is the case-insensitive version used with external tools.
+
 ### Name 9 field data types.
+
+Auto Number, Currency, Date/Time, Geolocation, Number, Picklist, Text Area, Text (Encrypted), URL 
 
 ### What can a picklist field be dependent on?
 
+A picklist field can be dependent on another picklist. This allows the dependent picklist to be dynamically filtered based on the value selected in the controlling picklist. For example, the controlling picklist may be "color" and the dependent picklist "shade". The "shade" picklist would only display options that are shades of the specific color selected in the "color" picklist.
+
 ### What is the Schema Builder and what are some of the limitations it?
+
+The Schema Builder is a robust data visualization tool within Salesforce in which you can also edit your data model. Some limitations are the inability to select fields like geolocation, inability to set field-level security, and inability to add a field to a page layout.
 
 ## Relationships and Intro to Security
 
 ### What kinds of relationships can be modeled in Salesforce?
 
+- One to Many relationship (Master-Detail, Lookup, Hierarchical)
+- Many to Many relationship (Using Junction object)
+
 ### What kinds of relationships exist in Salesforce using Relationship Fields?
+
+-Lookup
+-Master-Detail
+-External Lookup
+
 ### What relationship is tightly coupled, and what are some limitations to it?
 
+Master-Detail relationships are tightly coupled. Objects cannot be a detail in more than two Master-Detail relationships. Within each Master-Detail relationship there can only be 3 levels of Detail (child, grand-child, great grand-child) to the Master. Standard objects like Account can only be the Master, not the Detail in these relationships.
+
 ### What relationship is loosely coupled and what are some limitations to it?
+
+Lookup relationships are loosely coupled. Roll-up summaries are not available in Lookup relationships. There is also no cascading-delete built into them.
 
 ### How is org level security controlled?
 
