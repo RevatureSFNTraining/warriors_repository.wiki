@@ -98,6 +98,18 @@ Lookup relationships are loosely coupled. Roll-up summaries are not available in
 
 ### How is org level security controlled?
 
+Org level security controls access to your org itself through profiles. Login hours and Login IP ranges are two common settings used to restrict when and where users can access your org.
+
 ### What levels of access can be set for object level security?
 
+CRED/CRUD:
+- Create
+- Read
+- Edit/Update
+- Delete
+
+You can also grant "View All" or "Modify All" access levels to an object for a given profile or permission set.
+
 ### What is a permission set and when would you use it?
+
+A permission set is used to extend access from the profile access already available. For example, a Sales manager may need additional permissions compared to the standard Sales employee profile. Permission sets cannot be used to remove existing access, only to add it. 
