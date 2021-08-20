@@ -127,3 +127,32 @@ You can also grant "View All" or "Modify All" access levels to an object for a g
 ### What is a permission set and when would you use it?
 
 A permission set is used to extend access from the profile access already available. For example, a Sales manager may need additional permissions compared to the standard Sales employee profile. Permission sets cannot be used to remove existing access, only to add it. 
+
+## Security and UI Customization
+
+### What does OWD stand for and what does it set?
+
+### What is the role hierarchy?
+
+### When should you use a sharing rule?
+
+### How is a queue different than a public group?
+
+### What tabs can be placed in an app?
+
+### Where can the placement and visibility of fields and related lists be controlled for any object?
+
+### What is a record type?
+
+### What does the Lightning App Builder allow you to make?
+
+### What are dynamic forms?
+
+### What are the different types of list views?
+
+### What are Quick Actions and what can they do?
+
+### What are the 2 types of quick actions and the difference between them?
+
+### What action is context-aware?
+
