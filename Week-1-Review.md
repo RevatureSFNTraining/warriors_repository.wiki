@@ -160,6 +160,8 @@ The page layout.
 
 ### What is a record type?
 
+
+
 ### What does the Lightning App Builder allow you to make?
 
 ### What are dynamic forms?
