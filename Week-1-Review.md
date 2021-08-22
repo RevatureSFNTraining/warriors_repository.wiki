@@ -172,6 +172,7 @@ Dynamic forms allow for the customization and migration of fields and sections f
 
 ### What are the different types of list views?
 
+
 ### What are Quick Actions and what can they do?
 
 ### What are the 2 types of quick actions and the difference between them?
