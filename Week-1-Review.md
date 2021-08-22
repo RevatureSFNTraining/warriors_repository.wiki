@@ -140,7 +140,7 @@ Role hierarchies ensure managers have access to the same records as their subord
 
 ### When should you use a sharing rule?
 
-
+Sharing rules extend sharing access to users in public groups or roles. They can be used grant Read or Read/Edit access to specified records.
 
 ### How is a queue different than a public group?
 
