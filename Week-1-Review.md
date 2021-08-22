@@ -172,6 +172,13 @@ Dynamic forms allow for the customization and migration of fields and sections f
 
 ### What are the different types of list views?
 
+_Table view_ is the default display option for list views. Much like a spreadsheet, the table view display allows users to view data in rows, wraps text, resizes and sorts by any column.
+
+_Kanban view_ visually summarizes data and permits updates by dragging and dropping cards as the user moves through the process to completion. Kanban view is particularly useful for improving visibility into your teams tasks while they are staged as records move through the process.
+
+_Split view_ enables users to view a list and record side by side, which saves time by reducing the need to navigate between records and tabs.
+
+Users can also pin list views to improve navigation. _Pinned list views_ enables users to access data faster and look up information.
 
 ### What are Quick Actions and what can they do?
 
