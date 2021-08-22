@@ -156,6 +156,8 @@ There are 4 types of tabs that can be placed in an app:
 
 ### Where can the placement and visibility of fields and related lists be controlled for any object?
 
+The page layout.
+
 ### What is a record type?
 
 ### What does the Lightning App Builder allow you to make?
