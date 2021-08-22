@@ -160,11 +160,15 @@ The page layout.
 
 ### What is a record type?
 
-
+Record types determine user accessibility of business processes, page layouts, and picklist values, and also limit user visibility.
 
 ### What does the Lightning App Builder allow you to make?
 
+The Lightning App Builder provides all the necessary tools and allows a user to create custom pages for the Salesforce mobile app and Lightning Experience.
+
 ### What are dynamic forms?
+
+Dynamic forms allow for the customization and migration of fields and sections from page layouts as individual components into the Lightning App Builder. The developer can configure them and provide users of that page only the fields and sections they require.
 
 ### What are the different types of list views?
 
