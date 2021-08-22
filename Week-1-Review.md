@@ -178,7 +178,7 @@ _Kanban View_ visually summarizes data and permits updates by dragging and dropp
 
 _Split View_ enables users to view a list and record side by side, which saves time by reducing the need to navigate between records and tabs.
 
-Users can also pin list views to improve navigation. _Pinned list views_ enables users to access data faster and look up information.
+Users can also pin list views to improve navigation. _Pinned list views_ enable users to access data faster and look up specific information.
 
 ### What are Quick Actions and what can they do?
 
