@@ -172,17 +172,17 @@ Dynamic forms allow for the customization and migration of fields and sections f
 
 ### What are the different types of list views?
 
-_Table view_ is the default display option for list views. Much like a spreadsheet, the table view display allows users to view data in rows, wraps text, resizes and sorts by any column.
+_Table View_ is the default display option for list views. Much like a spreadsheet, Table View display allows users to view data in rows, wraps text, resizes and sorts by any column.
 
-_Kanban view_ visually summarizes data and permits updates by dragging and dropping cards as the user moves through the process to completion. Kanban view is particularly useful for improving visibility into your teams tasks while they are staged as records move through the process.
+_Kanban View_ visually summarizes data and permits updates by dragging and dropping cards as the user moves through the process to completion. Kanban View is particularly useful for improving visibility into your teams tasks while they are staged as records move through the process.
 
-_Split view_ enables users to view a list and record side by side, which saves time by reducing the need to navigate between records and tabs.
+_Split View_ enables users to view a list and record side by side, which saves time by reducing the need to navigate between records and tabs.
 
 Users can also pin list views to improve navigation. _Pinned list views_ enables users to access data faster and look up information.
 
 ### What are Quick Actions and what can they do?
 
-_Quick actions_ help smooth navigation and workflow by providing convenient access to relevant information. From defined functionality, quick actions can invoke Lightning components, flows, Visualforce pages, and canvas apps.
+_Quick Actions_ help smooth navigation and workflow by providing convenient access to relevant information. From defined functionality, Quick Actions can invoke Lightning components, flows, Visualforce pages, and canvas apps.
 
 ### What are the 2 types of quick actions and the difference between them?
 
