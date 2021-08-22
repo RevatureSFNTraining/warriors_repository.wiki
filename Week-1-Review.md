@@ -160,7 +160,7 @@ The page layout.
 
 ### What is a record type?
 
-Record types determine user accessibility of business processes, page layouts, and picklist values, and also limit user visibility.
+Record types determine user accessibility and limit user visibility of business processes, page layouts and picklist values.
 
 ### What does the Lightning App Builder allow you to make?
 
