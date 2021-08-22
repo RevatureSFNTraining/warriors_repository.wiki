@@ -144,6 +144,8 @@ Sharing rules extend sharing access to users in public groups or roles. They can
 
 ### How is a queue different than a public group?
 
+Queue is a collection of records and a public group is a collection of Users.
+
 ### What tabs can be placed in an app?
 
 ### Where can the placement and visibility of fields and related lists be controlled for any object?
