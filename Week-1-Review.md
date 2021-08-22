@@ -148,6 +148,12 @@ Queue is a collection of records and a public group is a collection of Users.
 
 ### What tabs can be placed in an app?
 
+There are 4 types of tabs that can be placed in an app:
+* Standard object tabs
+* Custom object tabs
+* Web tabs
+* Visualforce tabs
+
 ### Where can the placement and visibility of fields and related lists be controlled for any object?
 
 ### What is a record type?
