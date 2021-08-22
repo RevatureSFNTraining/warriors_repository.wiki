@@ -132,9 +132,15 @@ A permission set is used to extend access from the profile access already availa
 
 ### What does OWD stand for and what does it set?
 
+OWD stands for Organization Wide Defaults, and it sets the default access that users have to each other's records.
+
 ### What is the role hierarchy?
 
+Role hierarchies ensure managers have access to the same records as their subordinates. Each role in the hierarchy represents a level of data access that a user or group of users needs. 
+
 ### When should you use a sharing rule?
+
+
 
 ### How is a queue different than a public group?
 
