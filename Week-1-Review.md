@@ -184,3 +184,4 @@ You create global quick actions in a different place in Setup than object-specif
 
 ### What action is context-aware?
 
+Object-specific actions are context-aware.
