@@ -1,5 +1,6 @@
 * Edward - Added profiles to user roles, answered week one questions, worked on Project 0 in trailhead and set security and assigned profiles to user roles.
-* Christopher -
+* Christopher - Completed almost all of project 0. Page layouts, list views and UI over the weekened.. Majority of security was completed friday. Reviewed as a team. 
+Overview project 0 todo to make sure I complete any outstanding pieces.
 * Joseph - Worked on project 0, adding security and UI elements. Worked on trailheads to shore up knowledge. Met with team over weekend to review.
 * Liam -
 * Canbin -
