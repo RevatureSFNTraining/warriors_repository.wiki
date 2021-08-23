@@ -3,4 +3,4 @@
 * Joseph - Worked on project 0, adding security and UI elements. Worked on trailheads to shore up knowledge. Met with team over weekend to review.
 * Liam -
 * Canbin -
-* Matthew -
+* Matthew - Finished security, and finished Trailhead tutorial on UI. Studied for exam, added page layouts, record types, list views, and still need to implement dynamic forms. Reviewed with group over the weekend to get ready for Monday exams.
