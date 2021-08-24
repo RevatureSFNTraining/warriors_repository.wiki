@@ -1,5 +1,3 @@
-# Github Command Line API
-
 ### Change directory
 `cd [Github directory]`
 
