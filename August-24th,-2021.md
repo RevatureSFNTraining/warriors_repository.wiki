@@ -3,4 +3,4 @@
 * Joseph -
 * Liam -
 * Canbin -
-* Matthew -
+* Matthew - Worked on some finishing touches for p0 part 1, studied for QC, worked on some trailheads.
