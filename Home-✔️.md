@@ -1,5 +1,6 @@
 # Welcome to the project_0_warriors wiki!
-<img align="center" width="400" height="400" src="https://pbs.twimg.com/profile_images/489121724957331457/UgoZdJ0X_400x400.png"> </img>
+<p align="center">
+<img width="400" height="400" src="https://pbs.twimg.com/profile_images/489121724957331457/UgoZdJ0X_400x400.png"> </p>
 
 ___
 ***
