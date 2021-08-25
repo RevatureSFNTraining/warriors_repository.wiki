@@ -9,3 +9,24 @@
 
 ## Challenge IV
 **Create a map of Accounts to Contacts with the default email or phone value. Accounts that do not have any Contacts with the default email or phone value should be ignored.**
+
+```
+## Challenge I - Christopher Dirkswager
+public class AddDroid {
+//Method will add 151 new droid accounts. 
+//BB-0F through BB-150F. It returns database upsertresult object.
+	Public Database.UpsertResult[] AddBatch24B(){
+		//create array of 151 accounts
+		//// Create an empty list of Accounts
+		List<Account> droidSet = new List<Account>();
+		// set droidSet values for each account within the list.
+        for (Integer i = 0; i<droidSet.size(); i++) {
+    		//how do I update Account variables
+🚫		droidSet(i).FirstName = 'BB-' + i + 'F';
+		}	
+        //Upsert? I don't know. HAH
+⚠️    	Database.UpsertResult[] UR = Database.upsert(droidSet, true); 
+    	
+        return UR;
+     }
+}
