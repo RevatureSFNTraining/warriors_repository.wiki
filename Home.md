@@ -1,14 +1,14 @@
 # Welcome to the project_0_warriors wiki!
 ![Warriors](https://pbs.twimg.com/profile_images/489121724957331457/UgoZdJ0X_400x400.png)
 ### Weekly Study Guides
-* [Week 1] (https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Review)
-> * [SDLC] (https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Review#sdlc)
-> * [SF architecture & data modeling] (https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Review#sf-architecture--data-modeling)
-> * [Relationships and intro to security] (https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Review#relationships-and-intro-to-security)
-> * [Security and UI customization] (https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Review#security-and-ui-customization)
+* [Week 1](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Review)
+> * [SDLC](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Review#sdlc)
+> * [SF architecture & data modeling](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Review#sf-architecture--data-modeling)
+> * [Relationships and intro to security](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Review#relationships-and-intro-to-security)
+> * [Security and UI customization](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Review#security-and-ui-customization)
 
-*  [Week 2] (https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-2-Review)
-> * [intro-to-apex] (https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-2-Review#intro-to-apex)
+*  [Week 2](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-2-Review)
+> * [intro-to-apex](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-2-Review#intro-to-apex)
 
 
 
