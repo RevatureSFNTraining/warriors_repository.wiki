@@ -14,4 +14,4 @@
 
 > [8/24/21-Project 0,P1](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/August-24th,-2021)
 
-> [8/25/21-Project 0](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/August-25th,-2021)
+> [8/25/21-Project 0,P1](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/August-25th,-2021)
