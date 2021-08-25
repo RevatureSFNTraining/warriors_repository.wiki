@@ -1,9 +1,9 @@
 # Welcome to the project_0_warriors wiki!
-<div align="center"> ![Warriors](https://pbs.twimg.com/profile_images/489121724957331457/UgoZdJ0X_400x400.png) </div>
+![Warriors](https://pbs.twimg.com/profile_images/489121724957331457/UgoZdJ0X_400x400.png)
 ___
 ***
 
-### Weekly Study Guides
+### <div align="center"> Weekly Study Guides </div
 * ✔️[**Week 1**](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Review)
 > * ✔️[SDLC](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Review#sdlc)
 > * ✔️[SF architecture & data modeling](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Review#sf-architecture--data-modeling)
