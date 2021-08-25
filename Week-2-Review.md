@@ -20,7 +20,7 @@
 
 **_Write a SOQL query to retrieve total annual revenue of Accounts by rating, with no null values_**
 
-**_What are the DML operations?*_*
+**_What are the DML operations?_**
 
 **_How can we perform a partial insertion of a collection of records?_**
 
