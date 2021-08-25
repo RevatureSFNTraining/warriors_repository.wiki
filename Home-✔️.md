@@ -19,7 +19,7 @@ ___
 ***
 ___
 
-### _Standup Log_
+### <div align="center">_Standup Log_</div>
 
 **Week 1 Standup:**
 > [8/18/21-Project 0:P1](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Aug-18th,-2021)
