@@ -7,5 +7,5 @@
 ## Challenge III
 **Query for all Contacts without an email and/or a phone field and give default values for those fields**
 
-## [2:02 PM] Numair Asghar: Challenge IV
+## Challenge IV
 **Create a map of Accounts to Contacts with the default email or phone value. Accounts that do not have any Contacts with the default email or phone value should be ignored.**
