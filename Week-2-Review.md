@@ -1,31 +1,31 @@
 ### Intro to Apex 
 
-**What are the different data types that exist within Apex?**
+**_What are the different data types that exist within Apex?_**
 
-**What are the control-flow statements?**
+**_What are the control-flow statements?_**
 
-**What is a method?**
+**_What is a method?_**
 
-**What is a class?**
+**_What is a class?_**
 
-**What kind of loops exist in Apex?**
+**_What kind of loops exist in Apex?_**
 
 ### SOQL, DML, & TCL
 
-**Write a SOQL query to retrieve all the Opportunities in the system.**
+**_Write a SOQL query to retrieve all the Opportunities in the system._**
 
-**Write a SOQL query to retrieve all Contacts with either 2 a’s or 2 e’s in the name.**
+**_Write a SOQL query to retrieve all Contacts with either 2 a’s or 2 e’s in the name._**
 
-**Write a SOQL query to retrieve all Accounts and their associated Contacts Opportunities in the system.**
+**_Write a SOQL query to retrieve all Accounts and their associated Contacts Opportunities in the system._**
 
-**Write a SOQL query to retrieve total annual revenue of Accounts by rating, with no null values**
+**_Write a SOQL query to retrieve total annual revenue of Accounts by rating, with no null values_**
 
-**What are the DML operations?**
+**_What are the DML operations?*_*
 
-**How can we perform a partial insertion of a collection of records?**
+**_How can we perform a partial insertion of a collection of records?_**
 
-**What 2 methods are used to perform TCL?**
+**_What 2 methods are used to perform TCL?_**
 
 ### OOP Concepts, Exceptions, and Triggers
 
-**What are the 4 pillars of OOP?**
+**_What are the 4 pillars of OOP?_**
