@@ -3,7 +3,7 @@
 ___
 ***
 
-### <div align="center"> Weekly Study Guides </div
+### <div align="center"> Weekly Study Guides </div>
 * ✔️[**Week 1**](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Review)
 > * ✔️[SDLC](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Review#sdlc)
 > * ✔️[SF architecture & data modeling](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Review#sf-architecture--data-modeling)
