@@ -1,4 +1,4 @@
-* Edward - Worked on Project 0 UI, worked through Trailhead exercises, added Github wiki page to repo,
+* Edward - Worked on Project 0 UI, worked through Trailhead modules, added Github wiki page to repo.
 * Christopher - Finished implementing project review changes. Made a powerpoint. Records setup. Pushed and pulled readme with git. Plan to explore Apex today.
 * Joseph - Added more touches to project 0. Reviewed lecture notes and apex.
 * Liam - Added records for some of my objects in Project 0. Worked on some Trailhead modules on this week's material.
