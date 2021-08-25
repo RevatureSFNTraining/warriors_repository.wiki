@@ -1,6 +1,21 @@
 # Welcome to the project_0_warriors wiki!
 
-### _Looking for something?_
+
+![Warriors](https://pbs.twimg.com/profile_images/489121724957331457/UgoZdJ0X_400x400.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+### _Standup Log_
 
 **Week 1 Standup:**
 > [8/18/21-Project 0,P1](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Aug-18th,-2021)
