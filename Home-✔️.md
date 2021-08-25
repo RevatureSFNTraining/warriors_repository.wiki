@@ -1,5 +1,8 @@
 # Welcome to the project_0_warriors wiki!
 ![Warriors](https://pbs.twimg.com/profile_images/489121724957331457/UgoZdJ0X_400x400.png)
+___
+***
+
 ### Weekly Study Guides
 * ✔️[Week 1](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Review)
 > * ✔️[SDLC](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Review#sdlc)
