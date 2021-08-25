@@ -1,5 +1,5 @@
 # Welcome to the project_0_warriors wiki!
-! <div align='center'> [Warriors](https://pbs.twimg.com/profile_images/489121724957331457/UgoZdJ0X_400x400.png)</div>
+![Warriors](https://pbs.twimg.com/profile_images/489121724957331457/UgoZdJ0X_400x400.png)
 ___
 ***
 
