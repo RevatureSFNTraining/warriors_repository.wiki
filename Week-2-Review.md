@@ -2,13 +2,25 @@
 
 **_What are the different data types that exist within Apex?_**
 
+Primitive Data Types: blob, boolean, date, time, datetime, decimal, double, id, integer, long, sobject, string
+
+Non-Primitive Data Types: Lists, Sets, Maps, and Enum
+
 **_What are the control-flow statements?_**
+
+While loops, Do While Loops, For Loops, Condition Statements (If Statements, If-Else-If Statements, Switch Statements), List/Set For Loops
 
 **_What is a method?_**
 
+A block of code that represents behaviors.
+
 **_What is a class?_**
 
+A blueprint from which objects are created.
+
 **_What kind of loops exist in Apex?_**
+
+While loops, Do While Loops, For Loops, List/Set For Loops.
 
 ### SOQL, DML, & TCL
 
