@@ -3,4 +3,4 @@
 * Joseph - 
 * Liam - 
 * Canbin - Keep working on project 0 to make the UI look better.
-* Matthew - 
+* Matthew - changed security, added more record pages, worked on trailhead, reviewed notes from yesterday. Focusing on Apex studying today.
