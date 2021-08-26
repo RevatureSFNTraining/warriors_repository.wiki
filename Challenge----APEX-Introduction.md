@@ -21,9 +21,53 @@ public class AddDroid {
 }
 ```
 
+### Joseph Gay
+```
+public class AccountService {
+	
+    public void createAll() {
+        list<Account> acctList = new List<Account>();
+        
+        for (integer i = 1; i <= 10; i++) {
+            Account sampleAcct = new Account(Name = 'Sample Account ' + i);
+            acctList.add(sampleAcct);
+            system.debug('Creating account: ' + sampleAcct.Name);
+        }
+		
+        system.debug('Created accounts successfully');        
+        insert acctList;
+    }
+}
+```
 
 ## Challenge II
 **Query for the accounts you made, and then remove only those accounts from the database.**
+### Joseph Gay
+```
+public class AccountService {
+	
+    public List<Account> getAll() {
+        list<Account> acctList = [
+            SELECT Name FROM Account
+            WHERE Name LIKE 'Sample Account%' 
+            ORDER BY Name ASC NULLS FIRST
+        ];
+        
+        system.debug(acctList);
+        return acctList;
+    }
+    
+    public void deleteAll() {
+        list<Account> acctList = [
+            SELECT Name FROM Account 
+            WHERE Name LIKE 'Sample Account%'
+        ];
+        
+        system.debug('Deleted accounts successfully');
+        Database.delete(acctList, false);
+    }
+}
+```
 
 ## Challenge III
 **Query for all Contacts without an email and/or a phone field and give default values for those fields**
