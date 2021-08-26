@@ -1,1 +1,38 @@
-Welcome to the project_0_warriors wiki!
+# Welcome to the project_0_warriors wiki!
+<p align="center">
+<img width="400" height="400" src="https://pbs.twimg.com/profile_images/489121724957331457/UgoZdJ0X_400x400.png"> </p>
+
+___
+***
+
+### <div align="center"> Weekly Study Guides </div>
+* ✔️[**Week 1**](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Review)
+> * ✔️[SDLC](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Review#sdlc)
+> * ✔️[SF architecture & data modeling](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Review#sf-architecture--data-modeling)
+> * ✔️[Relationships and intro to security](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Review#relationships-and-intro-to-security)
+> * ✔️[Security and UI customization](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Review#security-and-ui-customization)
+
+* ⛔ [**Week 2**](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-2-Review)
+> * ✔️ [Introduction to Apex](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-2-Review#intro-to-apex)
+> * ⛔ [SOQL, DML, TCL](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-2-Review#soql-dml--tcl)
+> * ⛔ [OOP concepts, Exceptions and Triggers](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-2-Review#oop-concepts-exceptions-and-triggers)
+
+
+***
+___
+
+### <div align="center">_Standup Log_</div>
+
+**Week 1 Standup:**
+> [8/18/21-Project 0:P1](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Aug-18th,-2021)
+
+> [8/19/21-Project 0:P1](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Aug-19th,-2021)
+
+> [8/20/21-Project 0:P1](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Aug-20th,-2021)
+
+**Week 2 Standups:**
+> [8/23/21-Project 0:P1](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/August-23rd,-2021)
+
+> [8/24/21-Project 0:P1](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/August-24th,-2021)
+
+> [8/25/21-Project 0:P1](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/August-25th,-2021)
