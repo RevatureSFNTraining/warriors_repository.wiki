@@ -1,6 +1,6 @@
 [//]: <> (This is a comment)
 [//]: <> (Template Below
-### Name
+**Name**
 **Update:** words
 **Struggles:** words
 **Plans:** words
