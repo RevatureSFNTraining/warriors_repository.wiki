@@ -2,6 +2,9 @@
 <img width="180" height="100" src="https://pbs.twimg.com/profile_images/489121724957331457/UgoZdJ0X_400x400.png"> </p>
 
 ___
+**Contents:**
+[Study Guides](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/_SidebarTest#weekly-study-guides)
+[Standups](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/_SidebarTest#standup-log)
 ***
 
 ### <div align="center"> Weekly Study Guides </div>
