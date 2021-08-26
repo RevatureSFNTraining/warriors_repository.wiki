@@ -1,13 +1,15 @@
 
-[comment]: <> (This is a comment, it will not be included)
 
-[//]: <> (This is also a comment.)
+[//]: <> (test)
 
-[comment]: <> (in  the output file unless you use it in)
 
-[comment]: <> (a reference style link.)###Name
 
-[//]: # (This may be the most platform independent comment)
+[//]: # (rest)
+
+[//]: test
+
+[//]: # test
+
 
     Did: Worked on UI. Read about triggers. Started practicing Apex coding.
     Struggles: Keeping up with everything.
