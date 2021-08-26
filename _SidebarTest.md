@@ -1,4 +1,3 @@
-# Welcome to the project_0_warriors wiki!
 <p align="center">
 <img width="200" height="200" src="https://pbs.twimg.com/profile_images/489121724957331457/UgoZdJ0X_400x400.png"> </p>
 
