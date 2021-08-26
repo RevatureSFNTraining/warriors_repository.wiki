@@ -1,5 +1,5 @@
 <p align="center">
-<img width="200" height="200" src="https://pbs.twimg.com/profile_images/489121724957331457/UgoZdJ0X_400x400.png"> </p>
+<img width="200" height="100" src="https://pbs.twimg.com/profile_images/489121724957331457/UgoZdJ0X_400x400.png"> </p>
 
 ___
 ***
