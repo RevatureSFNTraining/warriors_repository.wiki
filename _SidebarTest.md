@@ -4,6 +4,7 @@
 ___
 **Contents:**
 [Study Guides](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/_SidebarTest#weekly-study-guides)
+
 [Standups](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/_SidebarTest#standup-log)
 ***
 
