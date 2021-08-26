@@ -39,6 +39,20 @@ public class AccountService {
     }
 }
 ```
+### Canbin Mei
+
+public static void add151Accounts() {
+        List<Account> accList = new List<Account>();
+        for (Integer i = 1; i <= 150; i++) {
+            string acc = 'Account ' + i;
+            Account a = new Account(Name = acc);
+            accList.add(a);
+        }
+        Account a151 = new Account(Name = 'Account 151');
+        accList.add(a151);
+        insert accList;
+    }
+```
 
 ## Challenge II
 **Query for the accounts you made, and then remove only those accounts from the database.**
@@ -68,9 +82,39 @@ public class AccountService {
     }
 }
 ```
+### Canbin Mei
+```
+    public static void deleteAccounts() {
+        // Get the Accounts I want to delete.
+        List<Account> AccountsToDelete = [SELECT name FROM Account WHERE name LIKE 'Account%'];
+        // Delete those Accounts.
+        try {
+            delete AccountsToDelete;
+        } catch (DmlException e) {
+            System.debug(e); // It might fail because of cascading delete.
+        }
+    }
+```
 
 ## Challenge III
 **Query for all Contacts without an email and/or a phone field and give default values for those fields**
+
+### Canbin Mei
+```
+public static void defaultEmailAndPhone() {
+        List<Contact> contactWithoutEmail = [SELECT id FROM Contact WHERE email = null];
+        for (Contact c : contactWithoutEmail) {
+            c.email = 'a@b.com';
+            update c;
+        }
+        List<Contact> contactWithoutPhone = [SELECT id FROM Contact WHERE phone = null];
+        for (Contact c : contactWithoutEmail) {
+            c.phone = '(415)222-3333';
+            update c;
+        }
+    }
+```
+
 
 ## Challenge IV
 **Create a map of Accounts to Contacts with the default email or phone value. Accounts that do not have any Contacts with the default email or phone value should be ignored.**
