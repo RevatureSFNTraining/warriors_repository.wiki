@@ -8,9 +8,10 @@ OBJECT
 ------------------------
 
 ACCOUNT  
-[  ]  Walk Cost  
+[X]  Walk Cost  
 ---[ ]This is the baseline. ??Can you set default values?? Or should this be its own object? I think that makes the most sense. 
------NOTES: THis needs to be an object. account being the chil.d -- eh, not worth the effort. either way its wierd.
+-----NOTES: THis needs to be an object. account being the chil.d -- eh, not worth the effort. either way its wierd.   
+-----NOTES: default values set.   
 [  ] CostLoyaltyDiscount  
 ---[ ]Set default value 1.00??Can you set default values??  
 [  ] N/A  
