@@ -41,3 +41,16 @@ While loops, Do While Loops, For Loops, List/Set For Loops.
 ### OOP Concepts, Exceptions, and Triggers
 
 **_What are the 4 pillars of OOP?_**
+
+**_What is unique about an Inner Class?_**
+
+**_Name as many exceptions as you can:_**
+
+**_What are 4 important exception methods?_**
+
+**_What are our trigger best practices?_**
+
+**_What are trigger events?_**
+
+**_What are the 2 types of triggers?_**
+
