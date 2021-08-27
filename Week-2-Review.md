@@ -25,6 +25,9 @@ While loops, Do While Loops, For Loops, List/Set For Loops.
 ### SOQL, DML, & TCL
 
 **_Write a SOQL query to retrieve all the Opportunities in the system._**
+```
+SELECT id FROM Opportunity
+```
 
 **_Write a SOQL query to retrieve all Contacts with either 2 a’s or 2 e’s in the name._**
 
