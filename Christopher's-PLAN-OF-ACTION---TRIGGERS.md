@@ -39,7 +39,7 @@ NOTES:: field-level security.
 VP, Sales @ Marketing  
 [ ][WALK>Priority] view/edit  
 [ ][Walk>Complete] view  
-[ ][Account>WalkCost] view  
+[ ][Account>WalkCost] view/edit 
 [ ][Account>>CostLoyaltyDiscount] view  
   
 UberDog Walker  
@@ -77,3 +77,9 @@ CEO, UberDog
 [ ][Walk>Complete] view  
 [ ][Account>WalkCost] view  
 [ ][Account>>CostLoyaltyDiscount] view  
+
+Administrator
+[ ][WALK>Priority] view/edit  
+[ ][Walk>Complete] view/edit
+[ ][Account>WalkCost] view/edit 
+[ ][Account>>CostLoyaltyDiscount] view/edit  
