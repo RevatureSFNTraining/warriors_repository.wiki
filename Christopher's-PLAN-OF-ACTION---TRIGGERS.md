@@ -9,7 +9,7 @@ OBJECT
 
 ACCOUNT  
 [X]  Walk Cost  
----[ ]This is the baseline. ??Can you set default values?? Or should this be its own object? I think that makes the most sense. 
+---[X]This is the baseline. ??Can you set default values?? Or should this be its own object? I think that makes the most sense. 
 -----NOTES: THis needs to be an object. account being the chil.d -- eh, not worth the effort. either way its wierd.   
 -----NOTES: default values set.   
 [X] CostLoyaltyDiscount  
@@ -21,8 +21,9 @@ ACCOUNT
 WALK  
 [X] Priority  
 ---[ ]Auto calculated on new account. Oldest walk not complete gets checked.(TRIGGER)  
+---[ ]Set up dynamic field visibility on walk lightning page to popup priority message.
 [X] Complete  
----[X]When complete checked(updated), lock all fields   
+---[X]When complete checked(updated), lock all fields(sharing rules validation)  
 ---[ ]Send update to transactions(TRIGGER)  
 
 Transaction  
@@ -38,49 +39,50 @@ NOTES:: field-level security.
 ---------------------------  
 
 VP, Sales @ Marketing  
-[ ][WALK>Priority] view/edit  
-[ ][Walk>Complete] view  
-[ ][Account>WalkCost] view/edit 
-[ ][Account>>CostLoyaltyDiscount] view  
+[X][WALK>Priority] view/edit  
+[X][Walk>Complete] view  
+[X][Account>WalkCost] view/edit 
+[X][Account>>CostLoyaltyDiscount] view  
   
 UberDog Walker  
-[ ][WALK>Priority]  view  
-[ ][Walk>Complete] view/edit  
-[ ][Account>WalkCost] n/a  
-[ ][Account>>CostLoyaltyDiscount] n/a  
+[X][WALK>Priority]  view  
+[X][Walk>Complete] view/edit  
+[X][Account>WalkCost] n/a  
+[X][Account>>CostLoyaltyDiscount] n/a  
 
 UberDog Walker Organizer(PERMISSION SET)  
-[ ][WALK>Priority]  view  
-[ ][Walk>Complete] view/edit  
-[ ][Account>WalkCost] n/a  
-[ ][Account>>CostLoyaltyDiscount] n/a  
+[X][WALK>Priority]  view  
+[X][Walk>Complete] view/edit  
+[X][Account>WalkCost] n/a  
+[X][Account>>CostLoyaltyDiscount] n/a  
   
 Sales Team  
-[ ][WALK>Priority] view/edit  
-[ ][Walk>Complete] view  
-[ ][Account>WalkCost] view  
-[ ][Account>>CostLoyaltyDiscount] view  
+[X][WALK>Priority] view/edit  
+[X][Walk>Complete] view  
+[X][Account>WalkCost] view  
+[X][Account>>CostLoyaltyDiscount] view  
   
 Marketing Team  
-[ ][WALK>Priority] view  
-[ ][Walk>Complete] view  
-[ ][Account>WalkCost] view  
-[ ][Account>>CostLoyaltyDiscount] view  
+[X][WALK>Priority] view  
+[X][Walk>Complete] view  
+[X][Account>WalkCost] view  
+[X][Account>>CostLoyaltyDiscount] view  
   
 Operations Manager  
-[ ][WALK>Priority] view/edit  
-[ ][Walk>Complete] view/edit ----VALIDATION RULE> Operation Manager + Admin can update.  
-[ ][Account>WalkCost] view  
-[ ][Account>>CostLoyaltyDiscount] view  
+[X][WALK>Priority] view/edit  
+[X][Walk>Complete] view/edit 
+---[ ]VALIDATION RULE> Operation Manager + Admin can update.  
+[X][Account>WalkCost] view  
+[X][Account>>CostLoyaltyDiscount] view  
   
 CEO, UberDog  
-[ ][WALK>Priority] view/edit  
-[ ][Walk>Complete] view  
-[ ][Account>WalkCost] view  
-[ ][Account>>CostLoyaltyDiscount] view  
+[X][WALK>Priority] view/edit  
+[X][Walk>Complete] view  
+[X][Account>WalkCost] view  
+[X][Account>>CostLoyaltyDiscount] view  
 
 Administrator
-[ ][WALK>Priority] view/edit  
-[ ][Walk>Complete] view/edit
-[ ][Account>WalkCost] view/edit 
-[ ][Account>>CostLoyaltyDiscount] view/edit  
+[X][WALK>Priority] view/edit  
+[X][Walk>Complete] view/edit
+[X][Account>WalkCost] view/edit 
+[X][Account>>CostLoyaltyDiscount] view/edit  
