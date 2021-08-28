@@ -21,7 +21,7 @@ ACCOUNT
 WALK  
 [X] Priority  
 ---[ ]Auto calculated on new account. Oldest walk not complete gets checked.(TRIGGER)  
----[ ]Set up dynamic field visibility on walk lightning page to popup priority message.
+---[X]Set up dynamic field visibility on walk lightning page to popup priority message.
 [X] Complete  
 ---[X]When complete checked(updated), lock all fields(sharing rules validation)  
 ---[ ]Send update to transactions(TRIGGER)  
