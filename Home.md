@@ -21,7 +21,8 @@ ___
 * ⛔ [**Week 2**](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-2-Review)
 > * ✔️ [Introduction to Apex](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-2-Review#intro-to-apex)
 > * ⛔ [SOQL, DML, TCL](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-2-Review#soql-dml--tcl)
-> * ⛔ [OOP concepts, Exceptions and Triggers](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-2-Review#oop-concepts-exceptions-and-triggers)
+> * ✔️ [OOP concepts, Exceptions and Triggers](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-2-Review#oop-concepts-exceptions-and-triggers)
+> * ⛔ [Testing](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-2-Review#testing)
 
 
 ***
