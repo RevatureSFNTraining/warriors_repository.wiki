@@ -57,3 +57,18 @@ SELECT id FROM Opportunity
 
 **_What are the 2 types of triggers?_**
 
+**_What are trigger context variables?_**
+
+###Testing
+
+**_What is the annotation used for declaring a method or class as part of a test?_**
+
+**_What is the annotation used for making a private method visible?_**
+
+**_What are ways to create test data for test methods?_**
+
+**_What is the parameter that controls access to your org for a test?_**
+
+**_What are the code coverage percentages?_**
+
+**_What are the testing best practices?_**
