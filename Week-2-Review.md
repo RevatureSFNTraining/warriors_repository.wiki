@@ -84,15 +84,36 @@ After triggers - Can be used to make changes to other records (usually records i
 There are 13 predefined trigger context variables that can be used to get information about the invoking event for a trigger and work with the records involved.
 
 ### Testing
-
 **_What is the annotation used for declaring a method or class as part of a test?_**
+
+@isTest
 
 **_What is the annotation used for making a private method visible?_**
 
+@testvisible
+
 **_What are ways to create test data for test methods?_**
+
+1. Loading data with a CSV file as a static resource then passing it into the loadData method of the test class.
+
+2. Generating data through a test setup method declared with the @testSetup annotation. This test setup method will execute before each individual method, meaning the data only needs to be created once.
 
 **_What is the parameter that controls access to your org for a test?_**
 
+@isTest(SeeAllData = true | false)
+
 **_What are the code coverage percentages?_**
 
+Code coverage percentages show you what percentage of lines in your code have passed a given test and performed as expected. Salesforce requires at least 75% code coverage for code to be deployed into a production org, but the goal should always be 100% code coverage. Triggers are required to have at least 1% code coverage.
+
 **_What are the testing best practices?_**
+
+1. Positive - Ensure that the expected behavior occurs when the user correctly makes use of it. 
+
+2. Negative - Ensure that in the case of incorrect uses, the correct errors are returned.
+
+3. Single - Test that our code will execute correctly if a single record is passed in.
+
+4. Bulk - Test that our code can handle up to 200 records being passed in and still execute correctly. Check if there is a point where our code cannot handle the records being passed in.
+
+5. Restricted User Testing - Ensure that unauthorized users are not being given access to records or details that should be inaccessible to them.
