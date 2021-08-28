@@ -12,11 +12,11 @@ ACCOUNT
 ---[ ]This is the baseline. ??Can you set default values?? Or should this be its own object? I think that makes the most sense. 
 -----NOTES: THis needs to be an object. account being the chil.d -- eh, not worth the effort. either way its wierd.   
 -----NOTES: default values set.   
-[  ] CostLoyaltyDiscount  
----[ ]Set default value 1.00??Can you set default values??  
-[  ] N/A  
+[X] CostLoyaltyDiscount  
+---[X]Set default value 1.00??Can you set default values??  Value set to 0.00%
+[X] N/A  
 ---[ ] on new account, check branch account #. If branch full throw error.(Trigger)  
------NOTES: Although it is only logic>throw error, it requires a database query.  
+-----NOTES: Although it is only logic>throw error, it requires a database query to view non-visible fields.
 
 WALK  
 [X] Priority  
