@@ -45,19 +45,43 @@ SELECT id FROM Opportunity
 
 **_What are the 4 pillars of OOP?_**
 
+Encapsulation, Abstraction, Inheritance, and Polymorphism
+
 **_What is unique about an Inner Class?_**
+
+Inner classes cannot contain static methods and variables. There can only be one layer, so inner classes cannot have their own inner class. The access modifier for an inner class can never be more permissive than its outer class.
 
 **_Name as many exceptions as you can:_**
 
+DMLException, QueryException, ListException, sObjectException, NullPointerException, TypeException, LimitException, IllegalArgumentException, InvalidParameterValueException
+
 **_What are 4 important exception methods?_**
+
+getCause(), getMessage(), getStackTraceString(), getTypeName()
 
 **_What are our trigger best practices?_**
 
+1. Use only one trigger per object then use control flow and trigger context variables to determine the invoking event and apply the appropriate logic.
+
+2. Make logicless triggers - just use the trigger to call a handler class where the logic is contained.
+
+3. "Bulkify" your triggers - design them to work with up to 200 records without violating governor limits. This can be done by keeping SOQL and DML out of any loops and by operating on collections of records, not individual ones.
+
+4. Avoid writing recursive triggers. 
+
 **_What are trigger events?_**
+
+Trigger events are the actions that invoke triggers - the seven we can use are before insert, before update, before delete, after insert, after update, after delete, and after undelete
 
 **_What are the 2 types of triggers?_**
 
+Before triggers - Can be used to update or validate record values before a record is saved to the database.
+
+After triggers - Can be used to make changes to other records (usually records in other objects) based on changes to the record involved in the trigger event.
+
 **_What are trigger context variables?_**
+
+There are 13 predefined trigger context variables that can be used to get information about the invoking event for a trigger and work with the records involved.
 
 ###Testing
 
