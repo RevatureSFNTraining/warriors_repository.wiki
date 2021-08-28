@@ -16,7 +16,7 @@ ACCOUNT
 ---[X]Set default value 1.00??Can you set default values??  Value set to 0.00%
 [X] N/A  
 ---[ ] on new account, check branch account #. If branch full throw error.(Trigger)  
------NOTES: Although it is only logic>throw error, it requires a database query to view non-visible fields.
+-----NOTES: Although it is only logic>throw error, it requires a database query to view multiple fields.
 
 WALK  
 [X] Priority  
