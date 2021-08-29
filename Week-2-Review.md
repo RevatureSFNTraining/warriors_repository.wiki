@@ -25,10 +25,10 @@ While loops, Do While Loops, For Loops, List/Set For Loops.
 ### SOQL, DML, & TCL
 
 **_Write a SOQL query to retrieve all the Opportunities in the system._**
+
 ```
 SELECT * FROM Opportunity;
 ```
-
 **_Write a SOQL query to retrieve all Contacts with either 2 a’s or 2 e’s in the name._**
 
 ```
@@ -37,10 +37,14 @@ SELECT * FROM Contacts WHERE Name CONTAINS '%a%' HAVING COUNT(*) = 2 OR Name CON
 **_Write a SOQL query to retrieve all Accounts and their associated Contacts Opportunities in the system._**
 
 ```
-SELECT Id, Name, (SELECT id FROM Contacts), (SELECT id FROM opportunities) FROM Account
+SELECT Id, Name, (SELECT id FROM Contacts), (SELECT id FROM opportunities) FROM Account;
 ```
 
 **_Write a SOQL query to retrieve total annual revenue of Accounts by rating, with no null values_**
+
+```
+SELECT annualrevenue, FROM Accounts WHERE annualrevanue != null ORDER BY rating
+```
 
 **_What are the DML operations?_**
 
