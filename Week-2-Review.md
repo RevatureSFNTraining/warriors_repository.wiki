@@ -26,11 +26,14 @@ While loops, Do While Loops, For Loops, List/Set For Loops.
 
 **_Write a SOQL query to retrieve all the Opportunities in the system._**
 ```
-SELECT id FROM Opportunity
+SELECT * FROM Opportunity;
 ```
 
 **_Write a SOQL query to retrieve all Contacts with either 2 a’s or 2 e’s in the name._**
 
+```
+SELECT * FROM Contacts WHERE Name WHERE Name CONTAINS '%a%' HAVING COUNT(*) = 2 OR Name CONTAINS '%e%' HAVING COUNT(*) = 2;
+```
 **_Write a SOQL query to retrieve all Accounts and their associated Contacts Opportunities in the system._**
 
 **_Write a SOQL query to retrieve total annual revenue of Accounts by rating, with no null values_**
