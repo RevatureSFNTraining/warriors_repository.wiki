@@ -36,6 +36,8 @@ SELECT * FROM Contacts WHERE Name CONTAINS '%a%' HAVING COUNT(*) = 2 OR Name CON
 ```
 **_Write a SOQL query to retrieve all Accounts and their associated Contacts Opportunities in the system._**
 
+```SELECT Id, Name, (SELECT id FROM Contacts), (SELECT id FROM opportunities) FROM Account```
+
 **_Write a SOQL query to retrieve total annual revenue of Accounts by rating, with no null values_**
 
 **_What are the DML operations?_**
