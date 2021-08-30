@@ -4,7 +4,7 @@
 **Struggles:** words       
 **Plans:** words       
 )
-
+_"Logic is the beginning of wisdom, not the end."_ -Spock
 
 ### Matthew
 
