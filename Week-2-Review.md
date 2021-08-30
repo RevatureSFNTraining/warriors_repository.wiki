@@ -27,23 +27,32 @@ While loops, Do While Loops, For Loops, List/Set For Loops.
 **_Write a SOQL query to retrieve all the Opportunities in the system._**
 
 ```
-SELECT * FROM Opportunity;
+SELECT Id FROM Opportunity
+
 ```
 **_Write a SOQL query to retrieve all Contacts with either 2 a’s or 2 e’s in the name._**
 
 ```
-SELECT * FROM Contact WHERE Name CONTAINS '%a%' HAVING COUNT(*) = 2 OR Name CONTAINS '%e%' HAVING COUNT(*) = 2;
+SELECT Id FROM Contact 
+WHERE Name LIKE '%a%a%' 
+OR Name LIKE '%e%e%'
 ```
 **_Write a SOQL query to retrieve all Accounts and their associated Contacts Opportunities in the system._**
 
 ```
-SELECT id, name, (SELECT id FROM Contacts), (SELECT id FROM opportunities) FROM Account;
+SElECT Id, 
+(SELECT Name FROM Contacts), 
+(SELECT Name FROM Opportunities) 
+FROM Account
 ```
 
 **_Write a SOQL query to retrieve total annual revenue of Accounts by rating, with no null values_**
 
 ```
-SELECT annualrevenue FROM Account WHERE annualrevanue != null ORDER BY rating;
+SELECT AnnualRevenue 
+FROM Account 
+WHERE AnnualRevenue != null 
+ORDER BY Rating 
 ```
 
 **_What are the DML operations?_**
