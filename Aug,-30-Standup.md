@@ -17,8 +17,8 @@ _"Logic is the beginning of wisdom, not the end."_ -Spock
 ### Edward
 
 ### Christopher
-**Update:** Studied. Did group activities.
-**Struggles:** Testing. What metrics determine percentages?
-**Plans:** Exam.. And updating triggers with more functionality.
-
+**Update:** Studied. Did group activities.  
+**Struggles:** Testing. What metrics determine percentages?  
+**Plans:** Exam.. And updating triggers with more functionality.  
+  
 ### Canbin       
