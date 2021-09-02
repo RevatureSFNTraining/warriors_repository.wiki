@@ -1,7 +1,14 @@
+<div align="right" style="display: inline">Next Week<a href="https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-3-Trailheads">➡️</a></div>
+<a href="https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Trailheads">⬅️️</a>Previous Week
+
+
+
+
 ***
 [🚫] [✔️]
+<details>
+  <summary markdown="span"><b>TABLE OF CONTENTS:</b></summary>
 
-**TABLE OF CONTENTS:**
 * [General Apex](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-2-Trailheads#general-apex)
 * [Testing](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-2-Trailheads#testing)
 * [IDE](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-2-Trailheads#ide)
@@ -9,6 +16,10 @@
 * [Git](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-2-Trailheads#git)
 * [Object Oriented Programming](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-2-Trailheads#oop)
 * [SOQL](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-2-Trailheads#soql)
+
+</details>
+
+
 
 ***
 
