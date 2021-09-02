@@ -1,0 +1,57 @@
+# UNDER CONSTRUCTION
+
+# GENERAL SALESFORCE:
+
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/custom-fields-quick-look/970dc4b104d2096238e48ac575109b9f_badge.png">[Custom Fields: Quick Look](https://trailhead.salesforce.com/en/content/learn/modules/custom-fields-quick-look)
+
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/create-a-custom-object-quick-look/5deb5444ce278f6e9b6cbe4065487095_badge.png">[Custom Objects: Quick Look](https://trailhead.salesforce.com/en/content/learn/modules/create-a-custom-object-quick-look)
+
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/lex_implementation_user_setup_mgmt/0ca91d0e5d2adc008ddc826eca1e95a2_badge.png">[User Management](https://trailhead.salesforce.com/en/content/learn/modules/lex_implementation_user_setup_mgmt)
+
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/data_modeling/c87f1c467561ff36a9bffdebcbc835e8_badge.png">[Data Modeling](https://trailhead.salesforce.com/en/content/learn/modules/data_modeling)
+
+
+>## EXPLORING STANDARD OBJECTS
+
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/lex_implementation_user_setup_mgmt/0ca91d0e5d2adc008ddc826eca1e95a2_badge.png">[Accounts & Contacts for Lightning Experience](https://trailhead.salesforce.com/en/content/learn/modules/accounts_contacts_lightning_experience)
+
+# RELATIONSHIPS
+
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/projects/build-a-data-model-for-a-recruiting-app/5ad1204bf035b36b63af1bcc92f04e9e_badge.png">[Build a Data Model for a Recruiting App](https://trailhead.salesforce.com/en/content/learn/projects/build-a-data-model-for-a-recruiting-app)
+
+
+# GENERAL SECURITY
+
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/data_security/ee6440dbd70febb184ba0a8f7fcd70eb_badge.png">[Data Security](https://trailhead.salesforce.com/en/content/learn/modules/data_security)
+
+
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/projects/protect-your-data-in-salesforce/004ad71c614a016eda94ea2e864a1258_badge.png">[Identity Basics](https://trailhead.salesforce.com/en/content/learn/modules/identity_basics)
+
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/security_basics/0657dcabf501a45f844f4cc467ed9e44_badge.png">[Security Basics](https://trailhead.salesforce.com/en/content/learn/modules/security_basics)
+
+
+>## OWD//SHARING RULES
+
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/data_security/ee6440dbd70febb184ba0a8f7fcd70eb_badge.png">[Protect Your Data in Salesforce](https://trailhead.salesforce.com/en/content/learn/projects/protect-your-data-in-salesforce)
+
+>## PERMISSION SETS
+
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/permission-set-groups/ac1b6203ee942a6e14fd79ece520a43f_badge.png">[Permission Set Groups](https://trailhead.salesforce.com/en/content/learn/modules/permission-set-groups)
+
+
+>## LOGIN PROCESS//PERMISSION SETS
+
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/identity_login/74dd5caa9ff0a6f9d8fa877bb09f0b21_badge.png">[User Authentication](https://trailhead.salesforce.com/en/content/learn/modules/identity_login)
+
+
+# UI
+
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/projects/quickstart-app-builder/4d4adca4ec2f595abf20a7e70f91552f_badge.png">[Quick Start: Lightning App Builder](https://trailhead.salesforce.com/en/content/learn/projects/quickstart-app-builder)
+
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/lightning_app_builder/e74ff600f7c04071af20c5d1e9686042_badge.png">[Lightning App Builder](https://trailhead.salesforce.com/en/content/learn/modules/lightning_app_builder)
+
+
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/lex_customization/d764204d87b3dc1833baa96fccb2dbf2_badge.png">[Lightning Experience Customization](https://trailhead.salesforce.com/en/content/learn/modules/lex_customization)
+
+
+
