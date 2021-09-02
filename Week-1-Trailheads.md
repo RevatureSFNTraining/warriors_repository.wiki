@@ -22,10 +22,9 @@
 
 # GENERAL SECURITY
 
-###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/data_security/ee6440dbd70febb184ba0a8f7fcd70eb_badge.png">[Data Security](https://trailhead.salesforce.com/en/content/learn/modules/data_security)
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/data_security/ee6440dbd70febb184ba0a8f7fcd70eb_badge.png">[Data Security](https://trailhead.salesforce.com/en/content/learn/modules/data_security) [<img width="20" height="20" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/superbadges/superbadge_security/2cb1e61a5ef594182a9a6a0b26862b5f_badge.png">](https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge_security)
 
-
-###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/projects/protect-your-data-in-salesforce/004ad71c614a016eda94ea2e864a1258_badge.png">[Identity Basics](https://trailhead.salesforce.com/en/content/learn/modules/identity_basics)
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/projects/protect-your-data-in-salesforce/004ad71c614a016eda94ea2e864a1258_badge.png">[Identity Basics](https://trailhead.salesforce.com/en/content/learn/modules/identity_basics)[<img width="20" height="20" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/superbadges/superbadge_security/2cb1e61a5ef594182a9a6a0b26862b5f_badge.png">](https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge_security)
 
 ###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/security_basics/0657dcabf501a45f844f4cc467ed9e44_badge.png">[Security Basics](https://trailhead.salesforce.com/en/content/learn/modules/security_basics)
 
@@ -41,7 +40,7 @@
 
 >## LOGIN PROCESS//PERMISSION SETS
 
-###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/identity_login/74dd5caa9ff0a6f9d8fa877bb09f0b21_badge.png">[User Authentication](https://trailhead.salesforce.com/en/content/learn/modules/identity_login)
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/identity_login/74dd5caa9ff0a6f9d8fa877bb09f0b21_badge.png">[User Authentication](https://trailhead.salesforce.com/en/content/learn/modules/identity_login)[<img width="20" height="20" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/superbadges/superbadge_security/2cb1e61a5ef594182a9a6a0b26862b5f_badge.png">](https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge_security)
 
 
 # UI
