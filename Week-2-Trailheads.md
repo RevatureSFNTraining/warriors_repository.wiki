@@ -1,6 +1,6 @@
 # UNDER CONSTRUCTION
 
-# APEX:
+# GENERAL APEX:
 
 ###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/apex_database/fab27840d343cc13934e9cf1f4a41dbc_badge.png">[Apex Basics & Database](https://trailhead.salesforce.com/en/content/learn/modules/apex_database)
 
@@ -23,7 +23,7 @@
 # Triggers:
 ###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/apex_triggers/b27bd74e219ef8fec8d06bfe71409cb5_badge.png">[Apex Triggers](https://trailhead.salesforce.com/en/content/learn/modules/apex_triggers)
 
-#Git:
+# Git:
 ###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/git-and-git-hub-basics/18ac221379d887006bf95555ad307e05_badge.png">[Git and GitHub Basics](https://trailhead.salesforce.com/en/content/learn/modules/git-and-git-hub-basics)
 
 # OOP:
