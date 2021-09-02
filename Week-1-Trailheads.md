@@ -1,7 +1,13 @@
-# UNDER CONSTRUCTION
-
+***
 [🚫] [✔️]
 
+**TABLE OF CONTENTS:**
+* [General Salesforce](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Trailheads#general-salesforce)
+* [Relationships](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Trailheads#relationships)
+* [General Security](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Trailheads#general-security)
+* [UI](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Trailheads#ui)
+
+***
 
 
 # GENERAL SALESFORCE:
@@ -50,7 +56,7 @@
 # UI
 
 ###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/projects/quickstart-app-builder/4d4adca4ec2f595abf20a7e70f91552f_badge.png">[Quick Start: Lightning App Builder](https://trailhead.salesforce.com/en/content/learn/projects/quickstart-app-builder)
-[🚫] Christopher Dirkswager
+[✔️] Christopher Dirkswager
 ###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/lightning_app_builder/e74ff600f7c04071af20c5d1e9686042_badge.png">[Lightning App Builder](https://trailhead.salesforce.com/en/content/learn/modules/lightning_app_builder)
 [🚫] Christopher Dirkswager
 
