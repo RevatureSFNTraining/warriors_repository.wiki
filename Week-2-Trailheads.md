@@ -8,6 +8,9 @@
 
 ###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/apex-basics-for-admins/cb318c4c53e69345a903fedd62fdee64_badge.png">[Apex Basics for Admins](https://trailhead.salesforce.com/en/content/learn/modules/apex-basics-for-admins)
 
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/projects/use-apex-to-automate-business-processes/1f1c8a5d573904aae345bcca42365da7_badge.png">[Use Apex to Automate Business Processes](https://trailhead.salesforce.com/en/content/learn/projects/use-apex-to-automate-business-processes)
+
+
 # TESTING:
 ###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/apex_testing/2d3d525254af58a32f2325da207505ea_badge.png">[Apex Testing](https://trailhead.salesforce.com/en/content/learn/modules/apex_testing)
 
