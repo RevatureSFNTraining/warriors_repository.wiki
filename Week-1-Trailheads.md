@@ -21,6 +21,10 @@
 ###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/data_modeling/c87f1c467561ff36a9bffdebcbc835e8_badge.png">[Data Modeling](https://trailhead.salesforce.com/en/content/learn/modules/data_modeling)
 [🚫] Christopher Dirkswager
 
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/scrum-and-kanban-at-salesforce/6f2e4fa7c7e10fe2375ff2b20ce6c663_badge.png">[Scrum and Kanban at Salesforce](https://trailhead.salesforce.com/en/content/learn/modules/scrum-and-kanban-at-salesforce)
+[🚫] Christopher Dirkswager
+
+
 >## EXPLORING STANDARD OBJECTS
 
 ###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/lex_implementation_user_setup_mgmt/0ca91d0e5d2adc008ddc826eca1e95a2_badge.png">[Accounts & Contacts for Lightning Experience](https://trailhead.salesforce.com/en/content/learn/modules/accounts_contacts_lightning_experience)
