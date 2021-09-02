@@ -64,6 +64,7 @@ ___
 > [APEX Introduction](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Challenge----APEX-Introduction)
 
 ### <div align="center">🦕Trailheads🦕</div>
+<div align="center">Looking for something to do? Add your name to the trailhead checklists!</div>
 > [WEEK 1](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Trailheads)
 
 > [WEEK 2](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-2-Trailheads)
