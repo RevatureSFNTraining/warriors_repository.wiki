@@ -1,5 +1,9 @@
 # UNDER CONSTRUCTION
 
+[🚫] [✔️]
+
+
+
 # GENERAL SALESFORCE:
 
 ###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/custom-fields-quick-look/970dc4b104d2096238e48ac575109b9f_badge.png">[Custom Fields: Quick Look](https://trailhead.salesforce.com/en/content/learn/modules/custom-fields-quick-look)
