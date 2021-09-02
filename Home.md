@@ -9,6 +9,8 @@ ___
 * [Standups](https://github.com/RevatureSFNTraining/project_0_warriors/wiki#standup-log)
 
 * [Challenges](https://github.com/RevatureSFNTraining/project_0_warriors/wiki#%EF%B8%8Fchallenges%EF%B8%8F)
+
+* 🦕[Looking for something to do?](https://github.com/RevatureSFNTraining/project_0_warriors/wiki#%EF%B8%8Fchallenges%EF%B8%8F)
 ***
 
 ### <div align="center"> Weekly Study Guides </div>
@@ -60,3 +62,10 @@ ___
 
 ### <div align="center">🏋️Challenges🏋️</div>
 > [APEX Introduction](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Challenge----APEX-Introduction)
+
+### <div align="center">🦕Trailheads🦕</div>
+> [WEEK 1](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Trailheads)
+
+> [WEEK 2](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-2-Trailheads)
+
+> [WEEK 3](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-3-Trailheads)
