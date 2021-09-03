@@ -11,6 +11,8 @@ ___
 * [Challenges](https://github.com/RevatureSFNTraining/project_0_warriors/wiki#%EF%B8%8Fchallenges%EF%B8%8F)
 
 * 🦕[Looking for something to do?](https://github.com/RevatureSFNTraining/project_0_warriors/wiki#%EF%B8%8Fchallenges%EF%B8%8F)
+
+* [Misc Superbadges](https://github.com/RevatureSFNTraining/project_0_warriors/wiki#misc-but-realted-superbadge-list)
 ***
 
 ### <div align="center"> Weekly Study Guides </div>
@@ -84,6 +86,29 @@ _<div align="center">Looking for something to do? Add your name to the trailhead
 
 ### <div align="center">Misc but realted Superbadge list</div>
 
-> [SFDX_VScode_setup/Web Components](https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge_lwc_specialist)
+<details>
 
-> [Service Cloud](https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge-service-cloud-admin-specialist)
+<summary markdown="span"> <img height = 20 width = 20 src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/superbadges/superbadge_lwc_specialist/0b422a78e019b08aa699dc76b48cc7e8_badge.png"><a href="https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge_lwc_specialist">Lightning Web Components Specialist</a></summary>
+* Visualforce     
+* Lightning Experience      
+* Apex methods   
+* Lightning Data Service   
+* JavaScript    
+* Lightning Web Components   
+* SFDX, salesforce and VScode   
+</details>
+
+<details>
+
+ <summary markdown="span"> <img height = 20 width = 20 src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/superbadges/superbadge-service-cloud-admin-specialist/8bc48ae493f3f928e11aba3d8a200c93_badge.png"><a href="https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge-service-cloud-admin-specialist">Service Cloud Specialist</a></summary>
+
+* Lightning Console 
+* Case management tools   
+* Entitlement management   
+* Case email   
+* Case routing  
+* Lightning Knowledge   
+* Automation tools   
+* Reports & Dashboards   
+</details>
+
