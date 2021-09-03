@@ -60,6 +60,8 @@ ___
 
 > [9/2/21-Project 0:P3](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Sept,-2,-2021)
 
+> [9/2/21-Project 0:P3](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Sept,-3,-2021)
+
 ### <div align="center">🏋️Challenges🏋️</div>
 > [APEX Introduction](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Challenge----APEX-Introduction)
 
