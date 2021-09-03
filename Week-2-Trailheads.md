@@ -36,7 +36,7 @@
 [🚫] Christopher Dirkswager
 
 # TESTING:
-###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/apex_testing/2d3d525254af58a32f2325da207505ea_badge.png">[Apex Testing](https://trailhead.salesforce.com/en/content/learn/modules/apex_testing)
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/apex_testing/2d3d525254af58a32f2325da207505ea_badge.png">[Apex Testing](https://trailhead.salesforce.com/en/content/learn/modules/apex_testing)[<img width="20" height="20" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/superbadges/superbadge_apex/2d3426c48dc056fd5c083ecb5cb66a56_badge.png">](https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge_apex)
 [🚫] Christopher Dirkswager
 # IDE:
 ###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/developer_console/a82f66a103ac46e465342fe42ae02375_badge.png">[Developer Console Basics](https://trailhead.salesforce.com/en/content/learn/modules/developer_console)
@@ -45,7 +45,7 @@
 [🚫] Christopher Dirkswager
 
 # Triggers:
-###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/apex_triggers/b27bd74e219ef8fec8d06bfe71409cb5_badge.png">[Apex Triggers](https://trailhead.salesforce.com/en/content/learn/modules/apex_triggers)
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/apex_triggers/b27bd74e219ef8fec8d06bfe71409cb5_badge.png">[Apex Triggers](https://trailhead.salesforce.com/en/content/learn/modules/apex_triggers)[<img width="20" height="20" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/superbadges/superbadge_apex/2d3426c48dc056fd5c083ecb5cb66a56_badge.png">](https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge_apex)
 [🚫] Christopher Dirkswager
 # Git:
 ###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/git-and-git-hub-basics/18ac221379d887006bf95555ad307e05_badge.png">[Git and GitHub Basics](https://trailhead.salesforce.com/en/content/learn/modules/git-and-git-hub-basics)
