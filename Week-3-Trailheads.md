@@ -37,7 +37,7 @@
 [🚫] Christopher Dirkswager
 
 ###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/point_click_business_logic/d685dcb20e493c1bd3aac9d20ffac6e6_badge.png">[Formulas and Validations](https://trailhead.salesforce.com/en/content/learn/modules/point_click_business_logic)[<img width="20" height="20" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/superbadges/superbadge_process_automation/575dc4f610559227f8617cc4d08c5268_badge.png">](https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge_process_automation)[<img width="20" height="20" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/superbadges/superbadge_lightning_platform_app_builder/2c0777d1847dfb7dcb0430a20b7c1538_badge.png">](https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge_lightning_platform_app_builder)
-[🚫] Christopher Dirkswager
+[✔️] Christopher Dirkswager
 
 
 # PROCESS BUILDER
