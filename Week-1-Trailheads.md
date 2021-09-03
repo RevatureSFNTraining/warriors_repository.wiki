@@ -42,9 +42,9 @@
 
 # GENERAL SECURITY
 
-###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/data_security/ee6440dbd70febb184ba0a8f7fcd70eb_badge.png">[Data Security](https://trailhead.salesforce.com/en/content/learn/modules/data_security) [<img width="20" height="20" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/superbadges/superbadge_security/2cb1e61a5ef594182a9a6a0b26862b5f_badge.png">](https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge_security)
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/data_security/ee6440dbd70febb184ba0a8f7fcd70eb_badge.png">[Data Security](https://trailhead.salesforce.com/en/content/learn/modules/data_security) [<img width="20" height="20" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/superbadges/superbadge_security/2cb1e61a5ef594182a9a6a0b26862b5f_badge.png">](https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge-lex-rd)
 [🚫] Christopher Dirkswager
-###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/projects/protect-your-data-in-salesforce/004ad71c614a016eda94ea2e864a1258_badge.png">[Identity Basics](https://trailhead.salesforce.com/en/content/learn/modules/identity_basics)[<img width="20" height="20" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/superbadges/superbadge_security/2cb1e61a5ef594182a9a6a0b26862b5f_badge.png">](https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge_security)
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/projects/protect-your-data-in-salesforce/004ad71c614a016eda94ea2e864a1258_badge.png">[Identity Basics](https://trailhead.salesforce.com/en/content/learn/modules/identity_basics)[<img alt ="SUPERBADGE" width="20" height="20" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/superbadges/superbadge_security/2cb1e61a5ef594182a9a6a0b26862b5f_badge.png">](https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge_security)
 [🚫] Christopher Dirkswager
 ###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/security_basics/0657dcabf501a45f844f4cc467ed9e44_badge.png">[Security Basics](https://trailhead.salesforce.com/en/content/learn/modules/security_basics)
 [🚫] Christopher Dirkswager
@@ -65,7 +65,7 @@
 
 # UI
 
-###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/projects/quickstart-app-builder/4d4adca4ec2f595abf20a7e70f91552f_badge.png">[Quick Start: Lightning App Builder](https://trailhead.salesforce.com/en/content/learn/projects/quickstart-app-builder)
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/projects/quickstart-app-builder/4d4adca4ec2f595abf20a7e70f91552f_badge.png">[Quick Start: Lightning App Builder](https://trailhead.salesforce.com/en/content/learn/projects/quickstart-app-builder)[<img width="20" height="20" alt="SUPERBADGE" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/superbadges/superbadge-lex-rd/e4f8cec0ddd1f90075424aa2c8b41d68_badge.png">](https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge_security)
 [✔️] Christopher Dirkswager
 ###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/lightning_app_builder/e74ff600f7c04071af20c5d1e9686042_badge.png">[Lightning App Builder](https://trailhead.salesforce.com/en/content/learn/modules/lightning_app_builder)
 [🚫] Christopher Dirkswager
