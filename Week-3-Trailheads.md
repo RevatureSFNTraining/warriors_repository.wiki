@@ -14,11 +14,17 @@
 
 ***
 
+# GENERAL
+
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/projects/workshop-battle-station/8ad789c461906bf7a5c8ecf76f770e6f_badge.png">[Build a Battle Station App](https://trailhead.salesforce.com/en/content/learn/projects/workshop-battle-station)[<img width="20" height="20" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/superbadges/superbadge_lightning_platform_app_builder/2c0777d1847dfb7dcb0430a20b7c1538_badge.png">](https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge_lightning_platform_app_builder)
+[🚫] Christopher Dirkswager
+
+
 
 
 # FLOW
 
-###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/business_process_automation/eee3b8f9f85dde3f6681645ded4aa215_badge.png">[Salesforce Flow](https://trailhead.salesforce.com/en/content/learn/modules/business_process_automation)[<img width="20" height="20" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/superbadges/superbadge_process_automation/575dc4f610559227f8617cc4d08c5268_badge.png">](https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge_process_automation)
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/business_process_automation/eee3b8f9f85dde3f6681645ded4aa215_badge.png">[Salesforce Flow](https://trailhead.salesforce.com/en/content/learn/modules/business_process_automation)[<img width="20" height="20" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/superbadges/superbadge_process_automation/575dc4f610559227f8617cc4d08c5268_badge.png">](https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge_process_automation)[<img width="20" height="20" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/superbadges/superbadge_lightning_platform_app_builder/2c0777d1847dfb7dcb0430a20b7c1538_badge.png">](https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge_lightning_platform_app_builder)
 
 [✔️] Christopher Dirkswager
 
@@ -30,7 +36,7 @@
 ###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/projects/improve-data-quality-for-a-cleaning-supply-app/a1ca67cd22ebc63e878814d0aea13fed_badge.png">[Improve Data Quality for Your Sales and Support Teams](https://trailhead.salesforce.com/en/content/learn/projects/improve-data-quality-for-a-cleaning-supply-app)
 [🚫] Christopher Dirkswager
 
-###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/point_click_business_logic/d685dcb20e493c1bd3aac9d20ffac6e6_badge.png">[Formulas and Validations](https://trailhead.salesforce.com/en/content/learn/modules/point_click_business_logic)[<img width="20" height="20" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/superbadges/superbadge_process_automation/575dc4f610559227f8617cc4d08c5268_badge.png">](https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge_process_automation)
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/point_click_business_logic/d685dcb20e493c1bd3aac9d20ffac6e6_badge.png">[Formulas and Validations](https://trailhead.salesforce.com/en/content/learn/modules/point_click_business_logic)[<img width="20" height="20" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/superbadges/superbadge_process_automation/575dc4f610559227f8617cc4d08c5268_badge.png">](https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge_process_automation)[<img width="20" height="20" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/superbadges/superbadge_lightning_platform_app_builder/2c0777d1847dfb7dcb0430a20b7c1538_badge.png">](https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge_lightning_platform_app_builder)
 [🚫] Christopher Dirkswager
 
 
@@ -42,12 +48,13 @@
 # Reports and Dashboards
 
 ###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/projects/create-reports-and-dashboards-for-sales-and-marketing-managers/2a2bce6ad403cdde43ef2e444803a15b_badge.png">[Create Reports and Dashboards for Sales and Marketing Managers](https://trailhead.salesforce.com/en/content/learn/projects/create-reports-and-dashboards-for-sales-and-marketing-managers)[<img width="20" height="20" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/superbadges/superbadge-lex-rd/e4f8cec0ddd1f90075424aa2c8b41d68_badge.png">](https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge_security)
+[🚫] Christopher Dirkswager
 
 ###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/lex_implementation_reports_dashboards/9dd7e1eb6612e9e04ec9e98ddb46e44c_badge.png">[Reports & Dashboards for Lightning Experience](https://trailhead.salesforce.com/en/content/learn/modules/lex_implementation_reports_dashboards)[<img width="20" height="20" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/superbadges/superbadge-lex-rd/e4f8cec0ddd1f90075424aa2c8b41d68_badge.png">](https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge_security)
-
-
+[🚫] Christopher Dirkswager
 
 # Leads and Opportunities
 
 
 ###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/leads_opportunities_lightning_experience/59b5454bc337616e4a0ac221f6af4f39_badge.png">[Leads & Opportunities for Lightning Experience](https://trailhead.salesforce.com/en/content/learn/modules/leads_opportunities_lightning_experience)[<img width="20" height="20" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/superbadges/superbadge_process_automation/575dc4f610559227f8617cc4d08c5268_badge.png">](https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge_process_automation)
+[🚫] Christopher Dirkswager
