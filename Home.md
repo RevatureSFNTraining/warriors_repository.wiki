@@ -31,15 +31,19 @@ ___
 ___
 
 ### <div align="center">_Standup Log_</div>
+<details>
+  <summary markdown="span"><b>Week 1 Standup:</b></summary>
 
-**Week 1 Standup:**
 > [8/18/21-Project 0:P1](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Aug-18th,-2021)
 
 > [8/19/21-Project 0:P1](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Aug-19th,-2021)
 
 > [8/20/21-Project 0:P1](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Aug-20th,-2021)
+</details>
 
-**Week 2 Standups:**
+<details>
+  <summary markdown="span"><b>Week 2 Standup:</b></summary>
+
 > [8/23/21-Project 0:P1](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/August-23rd,-2021)
 
 > [8/24/21-Project 0:P1](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/August-24th,-2021)
@@ -50,8 +54,11 @@ ___
 
 > [8/27/21-Project 0:P2](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Aug,-27,-2021)
 
+</details>
 
-**Week 3 Standups:**
+<details>
+  <summary markdown="span"><b>Week 3 Standup:</b></summary>
+
 > [8/30/21-Project 0:P2](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Aug,-30,-2021)
 
 > [8/31/21-Project 0:P2](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Aug,-31,-2021)
@@ -61,6 +68,8 @@ ___
 > [9/2/21-Project 0:P3](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Sept,-2,-2021)
 
 > [9/3/21-Project 0:P3](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Sept,-3,-2021)
+
+</details>
 
 ### <div align="center">🏋️Challenges🏋️</div>
 > [APEX Introduction](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Challenge----APEX-Introduction)
