@@ -4,13 +4,15 @@
 [🚫] [✔️]
 
 
-**TABLE OF CONTENTS:**
+<details>
+  <summary markdown="span"><b>Table of Contents:</b></summary>
+
 * [General Salesforce](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Trailheads#general-salesforce)
 * [Relationships](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Trailheads#relationships)
 * [General Security](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Trailheads#general-security)
 * [UI](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-1-Trailheads#ui)
 
-***
+</details>
 
 
 # GENERAL SALESFORCE:
