@@ -1,4 +1,4 @@
-Process Automation
+## Process Automation
 •	What actions can a workflow rule take?
 •	What rule criteria can fire a workflow rule?
 •	What are the steps for an approval process?
@@ -6,13 +6,13 @@ Process Automation
 •	What actions/action types does a Process Builder Process have?
 •	What types of flows are there?
 
-Metadata management
+## Metadata management
 •	What is a transaction?
 •	How can we track unauthorized org changes?
 •	What are the different ways of deploying metadata?
 •	What are the 4 sandbox types and their uses?
 
-Data Management
+## Data Management
 •	What are the different ways we can import data?
 •	What are the different ways we can export data?
 •	When exporting all data, are recycling bin records included?
@@ -20,7 +20,7 @@ Data Management
 •	Can we transfer all of a user’s owned records to someone else?
 •	What is an external id field used for?
 
-Data Visualization
+## Data Visualization
 •	What are the report types?
 •	What are the report formats?
 •	How many components can be on a dashboard at once?
