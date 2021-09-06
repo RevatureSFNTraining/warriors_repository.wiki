@@ -1,9 +1,15 @@
 ## Process Automation
+
 **•	What actions can a workflow rule take?**
+
 **•	What rule criteria can fire a workflow rule?**
+
 **•	What are the steps for an approval process?**
+
 **•	Who can edit an approval process once submitted?**
+
 **•	What actions/action types does a Process Builder Process have?**
+
 **•	What types of flows are there?**
 
 ## Metadata management
