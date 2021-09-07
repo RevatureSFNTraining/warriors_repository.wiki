@@ -106,6 +106,8 @@ Uses:
 
 **•	How many records can we delete with Mass Delete Records?**
 
+Up to 250 records.
+
 **•	Can we transfer all of a user’s owned records to someone else?**
 
 **•	What is an external id field used for?**
