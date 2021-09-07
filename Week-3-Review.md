@@ -82,13 +82,13 @@ A collection of operations executed through a single interaction with the server
 
 Types:
 
-1. Full Copy 
+1. Full Copy - fully copy of all records.
 
-2. Partial Copy
+2. Partial Copy - partial copy of org records.
 
-3. Developer
+3. Developer - 200mb of storage(no copy)
 
-4. Developer Pro
+4. Developer Pro - 1gb of storage(no copy)
 
 Uses: 
 
@@ -100,15 +100,25 @@ Uses:
 
 **•	What are the different ways we can import data?**
 
+❓  Data import wizard
+
 **•	What are the different ways we can export data?**
 
+❓ Data loader, Export and Export All
+
 **•	When exporting all data, are recycling bin records included?**
+
+While using 'Export All' within the data loader, yes. The regular 'Export' does not include recycling bin records.
+
 
 **•	How many records can we delete with Mass Delete Records?**
 
 Up to 250 records.
 
 **•	Can we transfer all of a user’s owned records to someone else?**
+
+Yes, with Mass Transfer Records. Only certain standard object records and custom objects records can be transferred.
+
 
 **•	What is an external id field used for?**
 
@@ -118,9 +128,15 @@ It is used for holding primary keys or other unique values that identify records
 
 **•	What are the report types?**
 
+❓ Custom and standard
+
 **•	What are the report formats?**
 
+Tabular, Summary, Matrix, and Joined
+
 **•	How many components can be on a dashboard at once?**
+
+20 components
 
 **•	Alchemy needs to create a contact sheet of Contact records. Which report format should they use?**
 
