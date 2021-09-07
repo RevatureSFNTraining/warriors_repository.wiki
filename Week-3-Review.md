@@ -76,7 +76,11 @@ A collection of operations executed through a single interaction with the server
 
 **•	How can we track unauthorized org changes?**
 
+Field Tracking History, and Audit Trail(paid version with more storage)
+
 **•	What are the different ways of deploying metadata?**
+
+❓ Change set
 
 **•	What are the 4 sandbox types and their uses?**
 
