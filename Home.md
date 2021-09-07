@@ -28,6 +28,11 @@ ___
 > * ✔️ [OOP concepts, Exceptions and Triggers](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-2-Review#oop-concepts-exceptions-and-triggers)
 > * ✔️ [Testing](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-2-Review#testing)
 
+* ✔️ [**Week 3**](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-3-Review)
+> * ✔️ [Process Automation](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-3-Review#process-automation)
+> * ✔️ [Metadata Management](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-3-Review#metadata-management)
+> * ✔️ [Data Management](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-3-Review#data-management)
+> * ✔️ [Data Visualization](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-3-Review#data-visualization)
 
 ***
 ___
