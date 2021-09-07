@@ -67,3 +67,8 @@
 
 # API
 ###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/api_basics/bd4f516a931fac11b96c18425275d8c7_badge.png">[Lightning Platform API Basics](https://trailhead.salesforce.com/en/content/learn/modules/api_basics)[<img width="20" height="20" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/superbadges/superbadge_integration/109b07c27bdad837c3c0776db69650c1_badge.png">](https://trailhead.salesforce.com/en/content/learn/superbadges/superbadge_integration)
+[🚫] Christopher Dirkswager
+
+# Approval Process
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/projects/build-a-discount-approval-process/5fb4842313cbb9dc10dfe125d508ffda_badge.png">[Build a Discount Approval Process](https://trailhead.salesforce.com/en/content/learn/projects/build-a-discount-approval-process)
+[✔️] Christopher Dirkswager
