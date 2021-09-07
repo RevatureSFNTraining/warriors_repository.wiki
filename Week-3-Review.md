@@ -72,11 +72,29 @@ ONLY the Administrator.
 
 **•	What is a transaction?**
 
+A collection of operations executed through a single interaction with the server.
+
 **•	How can we track unauthorized org changes?**
 
 **•	What are the different ways of deploying metadata?**
 
 **•	What are the 4 sandbox types and their uses?**
+
+Types:
+
+1. Full Copy 
+
+2. Partial Copy
+
+3. Developer
+
+4. Developer Pro
+
+Uses: 
+
+1. You can preview sandboxes to test and explore features of an upcoming release approximately four weeks before all orgs are updated with the release.
+
+2. Because it is a copy of a production org, you can prevent corrupting production data, or disrupting users when testing against the real data.
 
 ## Data Management
 
@@ -91,6 +109,8 @@ ONLY the Administrator.
 **•	Can we transfer all of a user’s owned records to someone else?**
 
 **•	What is an external id field used for?**
+
+It is used for holding primary keys or other unique values that identify records in external systems. They preserve relationships across data migrations and prevent the creation of duplicate records by identifying those that are already in our org through matching external Id values.
 
 ## Data Visualization
 
