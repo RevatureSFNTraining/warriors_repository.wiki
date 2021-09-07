@@ -73,6 +73,14 @@ ___
 
 </details>
 
+<details>
+  <summary markdown="span"><b>Week 4 Standup:</b></summary>
+
+> [9/7/21-Project 0:P3](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Sept,-7,-2021)
+
+</details>
+
+
 ### <div align="center">🏋️Challenges🏋️</div>
 > [APEX Introduction](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Challenge----APEX-Introduction)
 
