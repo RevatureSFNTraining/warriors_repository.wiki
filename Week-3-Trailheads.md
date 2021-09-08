@@ -41,6 +41,12 @@
 [🚫] Christopher Dirkswager
 
 
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/flow-testing-and-distribution/9f02416c1c56e108b9f834c8749ac15d_badge.png">[Flow Testing and Distribution](https://trailhead.salesforce.com/content/learn/modules/flow-testing-and-distribution)
+[🚫] Christopher Dirkswager
+
+###  <img width="30" height="30" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/screen_flow_distribution/bddcd7dcbf8e37a490b1f4cdcd89f97b_badge.png">[Screen Flow Distribution](https://trailhead.salesforce.com/content/learn/modules/screen_flow_distribution)
+[🚫] Christopher Dirkswager
+
 
 # VALIDATION & FORUMLA
 
