@@ -83,6 +83,8 @@ ___
 
 > [9/7/21-Project 0:P3](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Sept,-7,-2021)
 
+> [9/8/21 - Project 0:P3](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Sept,-8-2021)
+
 </details>
 
 
