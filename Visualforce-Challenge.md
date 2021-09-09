@@ -24,7 +24,7 @@ _As a bonus objective create a button that filters the results to just those in 
 
 ```
 
-## Challenge III
+## VF Challenge III
 **Display accounts and their related contacts.**<br>
 _Bonus: Ability to cycle through accounts and display one at a time._
 
@@ -33,7 +33,7 @@ _Bonus: Ability to cycle through accounts and display one at a time._
 
 ```
 
-## Challenge IV
+## VF Challenge IV
 **Create a table that shows a paginated table of Contacts with buttons to cycle the Contacts viewed in the table. Use a custom controller.**<br>
 _Bonus: Allow the page size to be controlled by the user._
 
@@ -41,7 +41,7 @@ _Bonus: Allow the page size to be controlled by the user._
 
 ```
 
-## Challenge IV
+## VF Challenge IV
 **Modify your table to instead display the Department, Title, Phone, and a custom field of "{Contact Name} of {Account Name}", and allow this table to be edited.**
 
 ```
