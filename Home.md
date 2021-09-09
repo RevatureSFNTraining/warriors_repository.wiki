@@ -101,6 +101,8 @@ _<div align="center">Looking for something to do? Add your name to the trailhead
 
 > [WEEK 3 Trails](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-3-Trailheads)
 
+> [WEEK 4 Trails](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Trailheads)
+
 ### <div align="center">Misc but realted Superbadge list</div>
 
 <details>
