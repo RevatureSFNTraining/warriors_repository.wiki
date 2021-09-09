@@ -1,5 +1,6 @@
-<a href="https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-2-Trailheads">⬅️️</a>Previous Week
 
+<div align="right" style="display: inline">Next Week<a href="https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Trailheads">➡️</a></div>
+<a href="https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-2-Trailheads">⬅️️</a>Previous Week
 
 ***
 [🚫] [✔️]
