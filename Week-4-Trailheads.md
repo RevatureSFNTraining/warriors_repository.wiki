@@ -31,5 +31,7 @@
 
 ###  [Set Up an Experience Cloud Site](https://help.salesforce.com/s/articleView?language=en_US&r=https%3A%2F%2Fwww.google.com%2F&id=sf.networks_setup_maintain_communities.htm&type=5)
 
+### [Trail - Expand Your Reach with Experience Cloud](https://trailhead.salesforce.com/en/content/learn/trails/communities)
+
 [🚫] Christopher Dirkswager
 ###  [Video 1hr - not great, but maybe helpful](https://www.youtube.com/watch?v=ULNpBtLh3vs)
