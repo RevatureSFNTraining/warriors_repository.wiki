@@ -87,6 +87,8 @@ ___
 
 > [9/9/21 - Project 1](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Sept,-9-2021)
 
+> [9/10/21 - Project 1](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Sept,-10-2021)
+
 </details>
 
 
