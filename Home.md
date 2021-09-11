@@ -34,6 +34,7 @@ ___
 > * 🚫 [Data Management](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-3-Review#data-management)
 > * 🚫 [Data Visualization](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-3-Review#data-visualization)
 
+* ✔️ [**Week 4**](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-4-Review)
 ***
 ___
 
