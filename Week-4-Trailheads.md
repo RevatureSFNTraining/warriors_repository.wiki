@@ -34,4 +34,8 @@
 [🚫] Christopher Dirkswager
 ###  [Video 1hr - not great, but maybe helpful](https://www.youtube.com/watch?v=ULNpBtLh3vs)
 
+[🚫] Christopher Dirkswager
+
 ### [Trail - Expand Your Reach with Experience Cloud](https://trailhead.salesforce.com/en/content/learn/trails/communities)
+
+[🚫] Christopher Dirkswager
