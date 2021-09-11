@@ -7,8 +7,9 @@
 <details>
   <summary markdown="span"><b>Table of Contents:</b></summary>
 
-* [CSS]()
-* [Visualforce]()
+* [CSS](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Trailheads#css)
+* [Visualforce](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Trailheads#visualforce)
+* [Experience Cloud](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Trailheads#experience-cloud)
 </details>
 
 ***
