@@ -1,6 +1,6 @@
 ### [☐ Click Here](https://github.com/RevatureSFNTraining/project_1_warriors/wiki) for today's Standup!
 ### [☐ Click Here](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-4-Review) for this weeks worksheet!
-### [☐ Click Here](https://github.com/RevatureSFNTraining/warriors_repository/projects/2) for P0 kanban board.
+### [☐ Click Here](https://github.com/RevatureSFNTraining/warriors_repository/projects/2) for P0 kanban.
 ### [☐ Click Here](https://github.com/RevatureSFNTraining/project_0_warriors/wiki) for P0 Home.
 ### [☐ HOME](https://github.com/RevatureSFNTraining/project_1_warriors/wiki)
 
