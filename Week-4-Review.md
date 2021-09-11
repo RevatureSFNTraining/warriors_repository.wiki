@@ -31,6 +31,7 @@ Expression syntax is the format used to notify the framework that the enclosed v
 * Action binding is the act of coupling a method inside a page’s controller to an event on the page through expression syntax. It allows you to define method behaviors in the controller and be able to make use of them on a Visualforce page.
 
 **What is included in the view state?**  
+
 The view state contains the hidden data describing the size, type, name, and value of components on your Visualforce page, the values of fields on the page, and objects returned by your declared controller.
 
 **What does the transient keyword do?**  
