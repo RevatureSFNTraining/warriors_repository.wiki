@@ -36,11 +36,11 @@ ___
 
 * ✔️ [**Week 4**](https://github.com/RevatureSFNTraining/project_0_warriors/wiki/Week-4-Review)
 
-> * [HTML](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Review#html)
+> * 🚫 [HTML](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Review#html)
 
-> * [CSS](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Review#css)
+> * 🚫 [CSS](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Review#css)
 
-> * [Javascript](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Review#js)
+> * 🚫 [Javascript](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Review#js)
 
 > * ✔️ [Visualforce](https://github.com/RevatureSFNTraining/warriors_repository/wiki/Week-4-Review#visualforce)
 ***
